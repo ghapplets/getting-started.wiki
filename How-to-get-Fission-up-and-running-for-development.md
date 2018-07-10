@@ -33,10 +33,11 @@ helm init
 Tiller (the Helm server-side component) has been installed into your Kubernetes Cluster.
 ```
 
-5a) [Install Fission](https://docs.fission.io/0.9.1/installation/installation/#install-fission)🔗 via Helm
-5b) Install Fission CLI (follow the instructions above)
+5) [Install Fission](https://docs.fission.io/0.9.1/installation/installation/#install-fission)🔗 via Helm
 
-6) Verify your Fission installation [by running an example](https://docs.fission.io/0.9.1/installation/installation/#run-an-example)
+6) Install Fission CLI (follow the instructions above)
+
+7) Verify your Fission installation [by running an example](https://docs.fission.io/0.9.1/installation/installation/#run-an-example)
 
 
 
