@@ -16,7 +16,7 @@ hubotjs-05e0d64c-8fed-11e8-9f05-080027ff751a-xow3zskc-6fbfwkrzj   1/2       Imag
 hubotjs-05e0d64c-8fed-11e8-9f05-080027ff751a-xow3zskc-6fbfxvmn6   1/2       ImagePullBackOff   0          4m
 ```
 
-If you see `ImagePullBackOff` that means your docker image wasn't found in the context. 
+If you see `ImagePullBackOff` or `ErrImagePull` that means your docker image wasn't found in the context. 
 
 ✅ Make sure to rebuild your Docker image after `minikube delete` or after the first time you run `minikube start`.
 
